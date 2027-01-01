@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Chronologie de la Fatimiyya"
-  tagline: "22 chapitres · 0 pages imprimées · 56 notes"
+  tagline: "22 chapitres · 0 pages imprimées · 0 notes"
   actions:
     - text: Télécharger EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-fatimiyya/releases/latest/download/ruzshomar-fatimiyya-fr.epub

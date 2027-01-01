@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Kronologi Fathimiyah"
-  tagline: "22 bab · 0 halaman cetak · 56 catatan"
+  tagline: "22 bab · 0 halaman cetak · 0 catatan"
   actions:
     - text: Unduh EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-fatimiyya/releases/latest/download/ruzshomar-fatimiyya-id.epub

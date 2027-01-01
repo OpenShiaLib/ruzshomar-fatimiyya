@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "روز شمار فاطمیہ"
-  tagline: "22 فصل · 0 صفحاتِ چاپی · 56 پاورقی"
+  tagline: "22 فصل · 0 صفحاتِ چاپی · 0 پاورقی"
   actions:
     - text: ڈاؤن لوڈ EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-fatimiyya/releases/latest/download/ruzshomar-fatimiyya-ur.epub

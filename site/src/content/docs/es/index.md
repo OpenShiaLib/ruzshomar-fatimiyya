@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Cronología de Fátima"
-  tagline: "22 capítulos · 0 páginas impresas · 56 notas"
+  tagline: "22 capítulos · 0 páginas impresas · 0 notas"
   actions:
     - text: Descargar EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-fatimiyya/releases/latest/download/ruzshomar-fatimiyya-es.epub

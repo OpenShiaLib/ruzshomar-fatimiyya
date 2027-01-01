@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "法蒂玛纪念日日程"
-  tagline: "22 章 · 0 印刷页 · 56 注释"
+  tagline: "22 章 · 0 印刷页 · 0 注释"
   actions:
     - text: 下载 EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-fatimiyya/releases/latest/download/ruzshomar-fatimiyya-zh.epub

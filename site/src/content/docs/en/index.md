@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "The Fatimiyya Day-by-Day Chronicle"
-  tagline: "22 chapters · 0 print pages · 56 footnotes"
+  tagline: "22 chapters · 0 print pages · 0 footnotes"
   actions:
     - text: Download EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-fatimiyya/releases/latest/download/ruzshomar-fatimiyya-en.epub

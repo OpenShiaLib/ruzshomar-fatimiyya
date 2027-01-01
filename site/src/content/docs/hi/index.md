@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "फ़ातिमिय्या का दिन-शुमार"
-  tagline: "22 अध्याय · 0 मुद्रित पृष्ठ · 56 टिप्पणियाँ"
+  tagline: "22 अध्याय · 0 मुद्रित पृष्ठ · 0 टिप्पणियाँ"
   actions:
     - text: EPUB डाउनलोड करें
       link: https://github.com/OpenShiaLib/ruzshomar-fatimiyya/releases/latest/download/ruzshomar-fatimiyya-hi.epub

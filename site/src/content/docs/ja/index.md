@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "ファーティミーヤの日めくり"
-  tagline: "22 章 · 0 印刷ページ · 56 注"
+  tagline: "22 章 · 0 印刷ページ · 0 注"
   actions:
     - text: EPUBをダウンロード
       link: https://github.com/OpenShiaLib/ruzshomar-fatimiyya/releases/latest/download/ruzshomar-fatimiyya-ja.epub

@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Хронология Фатимии"
-  tagline: "22 глав · 0 страниц печатного издания · 56 сносок"
+  tagline: "22 глав · 0 страниц печатного издания · 0 сносок"
   actions:
     - text: Скачать EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-fatimiyya/releases/latest/download/ruzshomar-fatimiyya-ru.epub

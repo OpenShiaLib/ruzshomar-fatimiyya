@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "روزنامة فاطمية"
-  tagline: "22 فصلاً · 0 صفحة طباعية · 56 حاشية"
+  tagline: "22 فصلاً · 0 صفحة طباعية · 0 حاشية"
   actions:
     - text: تنزيل EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-fatimiyya/releases/latest/download/ruzshomar-fatimiyya-ar.epub
